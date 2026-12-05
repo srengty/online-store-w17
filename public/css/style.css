@@ -1,0 +1,13 @@
+.banner{
+    overflow-x: auto;
+    scrollbar-width: none;
+    height: 64.7vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: stretch;
+    align-items: stretch;
+}
+.banner-item {
+    aspect-ratio: 2/3;
+    border-radius: 10px;
+}
