@@ -13,9 +13,11 @@ class RoleSeeder extends Seeder
      */
     public function run(): void
     {
-        Role::factory()->createMany([
-            ['role'=>'admin'],
-            ['role'=>'user']
-        ]);
+        if (Role::count() == 0) {
+            Role::factory()->createMany([
+                ['role' => 'admin'],
+                ['role' => 'user']
+            ]);
+        }
     }
 }
